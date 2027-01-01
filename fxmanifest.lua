@@ -2,6 +2,7 @@ fx_version 'cerulean'
 game 'gta5'
 
 name 'pvp-freedomstrike-crypto'
+author 'openlewa'
 description 'Awards bank money on Freedom Strike match win'
 version '1.0.0'
 
